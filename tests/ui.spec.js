@@ -14,7 +14,7 @@ test(
 
     // Step 4: Click the Clear button
     // (Swift Translator uses a button with text "Clear")
-    await page.getByRole('button', { name: /clear/i }).click();
+    await page.getByLabel('Clear').click();
 
     // Step 5: Verify input field is cleared
     const inputValue = await page.inputValue('textarea[placeholder*="Singlish"]');
